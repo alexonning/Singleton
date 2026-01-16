@@ -1,0 +1,41 @@
+# Configurações da aplicação de automação
+application:
+  name: "Automação Principal"
+  version: "1.0.0"
+  environment: "development"  # development, staging, production
+
+# Configurações do banco de dados
+database:
+  host: "localhost"
+  port: 5432
+  database_name: "automacao_db"
+  # Nomes das credenciais no Vault
+  username_vault_key: "db_username"
+  password_vault_key: "db_password"
+
+# Configurações do Vault
+vault:
+  url: "http://localhost:8200"
+  # Nome da credencial de autenticação no Vault
+  token_vault_key: "vault_token"
+  # Caminho dos secrets no Vault
+  secrets_path: "secret/data/automacao"
+
+# Configurações da rotina
+rotina:
+  # ID ou nome da rotina a ser executada
+  rotina_id: 1
+  # Tabela onde ficam as rotinas
+  tabela: "rotinas"
+
+# Configurações de logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/automacao.log"
+
+# Configurações adicionais da automação
+automation:
+  retry_attempts: 3
+  timeout_seconds: 300
+  parallel_execution: false

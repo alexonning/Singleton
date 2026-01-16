@@ -1,0 +1,19 @@
+# Dependências do projeto de automação
+
+# Leitura de arquivos YAML
+PyYAML>=6.0.1
+
+# Conexão com PostgreSQL
+psycopg2-binary>=2.9.9
+
+# Integração com HashiCorp Vault
+hvac>=2.1.0
+
+# Requests para chamadas HTTP
+requests>=2.31.0
+
+# Logging avançado (opcional)
+python-json-logger>=2.0.7
+
+# Variáveis de ambiente (opcional)
+python-dotenv>=1.0.0
